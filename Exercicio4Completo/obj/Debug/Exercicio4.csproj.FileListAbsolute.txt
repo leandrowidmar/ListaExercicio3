@@ -1,0 +1,7 @@
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\obj\Debug\Exercicio4.csprojAssemblyReference.cache
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\obj\Debug\Exercicio4.csproj.CoreCompileInputs.cache
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\bin\Debug\Exercicio4.exe.config
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\bin\Debug\Exercicio4.exe
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\bin\Debug\Exercicio4.pdb
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\obj\Debug\Exercicio4.exe
+C:\Users\E38365\source\repos\ExercicoCSharpListaClasses_Objetos\Exercicio4\obj\Debug\Exercicio4.pdb
